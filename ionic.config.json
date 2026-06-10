@@ -1,0 +1,7 @@
+{
+  "name": "clase2-adopta-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
